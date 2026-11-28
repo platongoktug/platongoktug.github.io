@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Göktuğ Kemaloğlu</title>
+  <meta name="description" content="Göktuğ Kemaloğlu — İşletme öğrencisi; finans, operasyon ve dijitalleşme. Deneyim, sertifikalar ve GitHub projeleri.">
+  <meta name="author" content="Göktuğ Kemaloğlu">
+  <meta name="theme-color" content="#0b0f0d">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Göktuğ Kemaloğlu">
+  <meta property="og:description" content="İşletme öğrencisi · Finans, operasyon &amp; dijitalleşme">
+  <meta property="og:url" content="https://platongoktug.github.io/">
+  <meta property="og:image" content="https://github.com/platongoktug.png">
+  <link rel="canonical" href="https://platongoktug.github.io/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">İçeriğe geç</a>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="Ana sayfa"><span class="prompt">~/</span>goktug</a>
+      <nav aria-label="Bölümler">
+        <ul class="nav-links">
+          <li><a href="#hakkimda" data-i18n="nav_about">Hakkımda</a></li>
+          <li><a href="#deneyim" data-i18n="nav_exp">Deneyim</a></li>
+          <li><a href="#projeler" data-i18n="nav_projects">Projeler</a></li>
+          <li><a href="#iletisim" data-i18n="nav_contact">İletişim</a></li>
+        </ul>
+      </nav>
+      <button class="lang" id="langBtn" type="button" aria-label="Dili değiştir / Switch language">EN</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero wrap" id="top">
+      <div class="hero-text">
+        <p class="eyebrow mono"><span class="dot"></span> <span data-i18n="status">Fethiye, Muğla · İş fırsatlarına açık</span></p>
+        <h1>Göktuğ<br>Kemaloğlu</h1>
+        <p class="lead" data-i18n="lead">İşletme öğrencisi. Finans, operasyon ve dijitalleşmenin kesiştiği yerde çalışıyorum; boş zamanlarımda otomasyon, yazılım ve yapay zekâ odaklı projeler geliştiriyorum.</p>
+        <div class="terminal mono" aria-hidden="true">
+          <span class="prompt">$</span> <span id="typed"></span><span class="caret">▍</span>
+        </div>
+        <div class="cta">
+          <a class="btn primary" href="#iletisim" data-i18n="cta_contact">İletişime geç</a>
+          <a class="btn" href="https://github.com/platongoktug" target="_blank" rel="noopener">
+            <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+            GitHub
+          </a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img class="avatar" src="https://github.com/platongoktug.png?size=320" alt="Göktuğ Kemaloğlu profil fotoğrafı" width="160" height="160" loading="eager">
+        <dl class="facts">
+          <div><dt data-i18n="f_study">Bölüm</dt><dd data-i18n="f_study_v">İşletme, 4. sınıf</dd></div>
+          <div><dt data-i18n="f_uni">Üniversite</dt><dd>Muğla Sıtkı Koçman Üni.</dd></div>
+          <div><dt data-i18n="f_grad">Mezuniyet</dt><dd>2027</dd></div>
+          <div><dt data-i18n="f_lang">Dil</dt><dd data-i18n="f_lang_v">İngilizce (B1)</dd></div>
+        </dl>
+        <div class="gh-stats mono" id="ghStats" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section wrap" id="hakkimda">
+      <h2><span class="num mono">01.</span> <span data-i18n="nav_about">Hakkımda</span></h2>
+      <div class="about">
+        <div>
+          <p data-i18n="about_1">Muğla Sıtkı Koçman Üniversitesi Fethiye İşletme Fakültesi'nde son sınıf öğrencisiyim. Bankacılıkta finans ve operasyon, kamuda hukuk işleri ve tüketici hakem heyeti, turizmde ise sahada operasyon deneyimi edindim.</p>
+          <p data-i18n="about_2">Teknik tarafı da seviyorum: IT temelleri sertifikalarım var ve süreçleri otomasyonla, yazılımla ve yapay zekâ araçlarıyla daha verimli hâle getiren yan projeler üzerinde çalışıyorum.</p>
+        </div>
+        <ul class="tags">
+          <li data-i18n="t1">Finans &amp; Bankacılık</li>
+          <li data-i18n="t2">Operasyon</li>
+          <li data-i18n="t3">Dijitalleşme</li>
+          <li data-i18n="t4">Süreç otomasyonu</li>
+          <li data-i18n="t5">Müşteri ilişkileri</li>
+          <li data-i18n="t6">IT destek</li>
+          <li data-i18n="t7">Sözleşme hukuku</li>
+          <li>Docker</li>
+          <li>Git &amp; GitHub</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section wrap" id="deneyim">
+      <h2><span class="num mono">02.</span> <span data-i18n="nav_exp">Deneyim</span></h2>
+      <ol class="timeline">
+        <li>
+          <p class="when mono" data-i18n="e1_when">Tem – Ağu 2026</p>
+          <h3>Vakıfbank <span class="at">· Fethiye Şubesi</span></h3>
+          <p class="role" data-i18n="e1_role">Finans / Operasyon Stajyeri</p>
+          <p data-i18n="e1_desc">Şube finans ve operasyon süreçlerinde görev aldım; bankacılık işleyişini ve müşteri odaklı hizmeti yakından deneyimledim.</p>
+        </li>
+        <li>
+          <p class="when mono" data-i18n="e2_when">May 2025 – Haz 2026</p>
+          <h3>Yazz Collective <span class="at">· Marina &amp; Otel</span></h3>
+          <p class="role" data-i18n="e2_role">Palamar &amp; Bellboy</p>
+          <p data-i18n="e2_desc">Marina ve otel operasyonlarında misafir karşılama, tekne yanaşma ve günlük saha koordinasyonunda çalıştım; işletmenin personel ihtiyacı için 15 kişinin işe alınmasına aracı oldum.</p>
+        </li>
+        <li>
+          <p class="when mono" data-i18n="e3_when">Eyl – Eki 2025</p>
+          <h3>T.C. Fethiye Kaymakamlığı <span class="at">· CB İK Ofisi</span></h3>
+          <p class="role" data-i18n="e3_role">Hukuk İşleri &amp; Tüketici Hakem Heyeti Stajyeri</p>
+          <p data-i18n="e3_desc">Kamu kurumunda hukuk işleri ve tüketici hakem heyeti süreçlerinde, başvuru ve dosya işlemlerine destek verdim.</p>
+        </li>
+      </ol>
+
+      <div class="two-col">
+        <div class="card">
+          <h3 data-i18n="edu_h">Eğitim</h3>
+          <p class="strong">Muğla Sıtkı Koçman Üniversitesi</p>
+          <p data-i18n="edu_v">Fethiye İşletme Fakültesi · İşletme (Lisans)</p>
+          <p class="muted mono" data-i18n="edu_when">Beklenen mezuniyet: 2027</p>
+        </div>
+        <div class="card">
+          <h3 data-i18n="cert_h">Sertifikalar</h3>
+          <ul class="certs">
+            <li><span class="mono muted">Google</span> <span data-i18n="c1">IT Destek Temelleri</span></li>
+            <li><span class="mono muted">Microsoft</span> <span data-i18n="c2">IT Temelleri</span></li>
+            <li><span class="mono muted">IBM</span> <span data-i18n="c3">IT Temelleri</span></li>
+            <li><span class="mono muted">BTK Akademi</span> <span data-i18n="c4">Sözleşme Hukuku</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section wrap" id="projeler">
+      <h2><span class="num mono">03.</span> <span data-i18n="nav_projects">Projeler</span></h2>
+      <p class="muted" data-i18n="proj_intro">GitHub'daki herkese açık repolarım, buraya otomatik olarak gelir.</p>
+      <div class="repos" id="repos" aria-live="polite">
+        <div class="repo skeleton"></div><div class="repo skeleton"></div><div class="repo skeleton"></div>
+      </div>
+      <p class="more"><a href="https://github.com/platongoktug?tab=repositories" target="_blank" rel="noopener" data-i18n="proj_all">Tüm repoları GitHub'da gör →</a></p>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section wrap contact" id="iletisim">
+      <h2><span class="num mono">04.</span> <span data-i18n="nav_contact">İletişim</span></h2>
+      <p class="lead" data-i18n="contact_lead">Finans, operasyon, dijitalleşme veya ofis/idari pozisyonlarla ilgili fırsatlar ve iş birlikleri için bana ulaşabilirsiniz.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://github.com/platongoktug" target="_blank" rel="noopener">github.com/platongoktug</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer mono">
+    <span>© <span id="year"></span> Göktuğ Kemaloğlu</span>
+    <span class="muted">Fethiye · TR</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
