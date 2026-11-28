@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sezonda · Fethiye Sezonluk İş İlanları</title>
+  <meta name="description" content="Fethiye, Ölüdeniz, Göcek, Çalış ve Hisarönü'nde sezonluk iş ilanları. Otel, restoran, marina, tekne ve tur işletmeleri için personel; sezonluk iş arayanlar için tek adres.">
+  <meta name="theme-color" content="#0a2540">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sezonda · Fethiye Sezonluk İş İlanları">
+  <meta property="og:description" content="Fethiye'de sezonluk iş ve personel, tek yerde.">
+  <meta property="og:url" content="https://platongoktug.github.io/sezonda/">
+  <link rel="canonical" href="https://platongoktug.github.io/sezonda/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="sezonda.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="logo" href="#top" aria-label="Sezonda ana sayfa">
+        <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><circle cx="16" cy="12" r="6" fill="#ffb547"/><path d="M2 22c3.5 0 3.5-2.5 7-2.5s3.5 2.5 7 2.5 3.5-2.5 7-2.5 3.5 2.5 7 2.5" fill="none" stroke="#3ec5d9" stroke-width="2.6" stroke-linecap="round"/><path d="M2 27.5c3.5 0 3.5-2.5 7-2.5s3.5 2.5 7 2.5 3.5-2.5 7-2.5 3.5 2.5 7 2.5" fill="none" stroke="#3ec5d9" stroke-width="2.6" stroke-linecap="round" opacity=".55"/></svg>
+        <span>Sezonda</span>
+      </a>
+      <nav aria-label="Bölümler">
+        <ul class="nav-links">
+          <li><a href="#ilanlar">İlanlar</a></li>
+          <li><a href="#nasil">Nasıl çalışır</a></li>
+          <li><a href="#sss">SSS</a></li>
+        </ul>
+      </nav>
+      <a class="btn small" href="#formlar" data-tab="isveren">İlan ver</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <p class="pill">Fethiye · Ölüdeniz · Göcek · Çalış · Hisarönü</p>
+        <h1>Fethiye'de sezonluk iş,<br><span>tek yerde.</span></h1>
+        <p class="lead">Oteller, restoranlar, marinalar, tekneler ve tur işletmeleri için personel; sezonda çalışmak isteyenler için güncel ilanlar. Ücretsiz.</p>
+        <div class="hero-cta">
+          <a class="btn big" href="#formlar" data-tab="aday">İş arıyorum</a>
+          <a class="btn big ghost" href="#formlar" data-tab="isveren">Personel arıyorum</a>
+        </div>
+        <ul class="sectors" aria-label="Sektörler">
+          <li>🏨 Otel & pansiyon</li><li>🍽️ Restoran & bar</li><li>⚓ Marina & tekne</li><li>🪂 Tur & aktivite</li><li>🏖️ Beach club</li><li>🛍️ Mağaza</li>
+        </ul>
+      </div>
+      <svg class="waves" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60c120 0 120-40 240-40s120 40 240 40 120-40 240-40 120 40 240 40 120-40 240-40 120 40 240 40v60H0z" fill="#f6fbfc"/></svg>
+    </section>
+
+    <section class="section wrap" id="ilanlar">
+      <div class="section-head">
+        <h2>Açık ilanlar</h2>
+        <div class="filters" role="group" aria-label="Sektöre göre filtrele" id="filters"></div>
+      </div>
+      <div class="jobs" id="jobs" aria-live="polite"></div>
+    </section>
+
+    <section class="section band" id="nasil">
+      <div class="wrap">
+        <h2>Nasıl çalışır?</h2>
+        <div class="steps">
+          <div class="step"><span>1</span><h3>Formu doldur</h3><p>İşletmen personel ihtiyacını, sen de aradığın işi 2 dakikada yaz.</p></div>
+          <div class="step"><span>2</span><h3>Kontrol ediyoruz</h3><p>Her ilan yayına girmeden önce tek tek kontrol edilir. Sahte ve eksik ilan yok.</p></div>
+          <div class="step"><span>3</span><h3>Eşleşiyoruz</h3><p>Uygun adayla işletmeyi buluşturuyor, iki tarafa da hızlıca dönüyoruz.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="formlar">
+      <div class="tabs" role="tablist" aria-label="Form türü">
+        <button role="tab" id="tab-aday" aria-controls="panel-aday" aria-selected="true">İş arıyorum</button>
+        <button role="tab" id="tab-isveren" aria-controls="panel-isveren" aria-selected="false">Personel arıyorum</button>
+      </div>
+
+      <div class="notice" id="notice" hidden>Formlar çok yakında aktif olacak. Kısa süre sonra tekrar uğra.</div>
+
+      <!-- ADAY FORMU -->
+      <form class="card form" id="panel-aday" role="tabpanel" aria-labelledby="tab-aday" data-type="aday" novalidate>
+        <input type="hidden" name="ilan_id" id="ilanId">
+        <p class="chosen" id="chosen" hidden></p>
+        <div class="grid">
+          <label>Ad soyad<input name="ad" required autocomplete="name"></label>
+          <label>Telefon (WhatsApp)<input name="telefon" required type="tel" autocomplete="tel" placeholder="05xx xxx xx xx"></label>
+          <label>İlgilendiğin işler
+            <select name="pozisyon" required>
+              <option value="">Seç…</option>
+              <option>Garson / komi</option><option>Mutfak / aşçı yardımcısı</option><option>Bar / barista</option>
+              <option>Resepsiyon / ön büro</option><option>Housekeeping / kat hizmetleri</option><option>Bellboy / bagaj</option>
+              <option>Marina / palamar / tekne personeli</option><option>Tur rehberi / animasyon</option><option>Satış / mağaza</option>
+              <option>Şoför / transfer</option><option>Teknik servis / bakım</option><option>Diğer</option>
+            </select>
+          </label>
+          <label>Tercih ettiğin bölge
+            <select name="bolge">
+              <option>Fark etmez</option><option>Fethiye merkez</option><option>Çalış</option><option>Ölüdeniz</option>
+              <option>Hisarönü / Ovacık</option><option>Göcek</option><option>Kayaköy</option><option>Faralya / Kabak</option>
+            </select>
+          </label>
+          <label>Ne zaman başlayabilirsin?<input name="baslangic" type="month"></label>
+          <label>Konaklama gerekiyor mu?
+            <select name="konaklama"><option>Hayır</option><option>Evet</option></select>
+          </label>
+          <label>Bildiğin diller<input name="diller" placeholder="Örn. İngilizce (orta), Rusça (başlangıç)"></label>
+          <label>Deneyim<input name="deneyim" placeholder="Örn. 2 sezon garsonluk"></label>
+          <label class="full">Eklemek istediklerin<textarea name="not" rows="3"></textarea></label>
+        </div>
+        <label class="check"><input type="checkbox" name="yas18" required> 18 yaşından büyüğüm.</label>
+        <label class="check"><input type="checkbox" name="kvkk" required> <span><a href="kvkk.html" target="_blank">Aydınlatma metnini</a> okudum; bilgilerimin iş eşleştirmesi için işlenmesini ve uygun işverenlerle paylaşılmasını kabul ediyorum.</span></label>
+        <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn big" type="submit">Başvurumu gönder</button>
+        <p class="status" role="status"></p>
+      </form>
+
+      <!-- İŞVEREN FORMU -->
+      <form class="card form" id="panel-isveren" role="tabpanel" aria-labelledby="tab-isveren" data-type="isveren" hidden novalidate>
+        <div class="grid">
+          <label>İşletme adı<input name="isletme" required autocomplete="organization"></label>
+          <label>Sektör
+            <select name="sektor" required>
+              <option value="">Seç…</option><option>Otel & pansiyon</option><option>Restoran & bar</option><option>Marina & tekne</option>
+              <option>Tur & aktivite</option><option>Beach club</option><option>Mağaza</option><option>Diğer</option>
+            </select>
+          </label>
+          <label>Aranan pozisyon<input name="pozisyon" required placeholder="Örn. Garson, resepsiyonist"></label>
+          <label>Kaç kişi?<input name="kisi" type="number" min="1" value="1"></label>
+          <label>Bölge
+            <select name="bolge" required>
+              <option value="">Seç…</option><option>Fethiye merkez</option><option>Çalış</option><option>Ölüdeniz</option>
+              <option>Hisarönü / Ovacık</option><option>Göcek</option><option>Kayaköy</option><option>Faralya / Kabak</option><option>Diğer</option>
+            </select>
+          </label>
+          <label>Başlangıç<input name="baslangic" type="month"></label>
+          <label>Konaklama
+            <select name="konaklama"><option>Yok</option><option>Var</option></select>
+          </label>
+          <label>Yemek
+            <select name="yemek"><option>Yok</option><option>Var</option></select>
+          </label>
+          <label>Ücret (isteğe bağlı)<input name="ucret" placeholder="Örn. Asgari ücret + bahşiş"></label>
+          <label>Yetkili kişi<input name="yetkili" required autocomplete="name"></label>
+          <label>Telefon<input name="telefon" required type="tel" autocomplete="tel"></label>
+          <label>E-posta (isteğe bağlı)<input name="eposta" type="email" autocomplete="email"></label>
+          <label class="full">İş tanımı ve aranan özellikler<textarea name="aciklama" rows="4" required></textarea></label>
+        </div>
+        <label class="check"><input type="checkbox" name="kvkk" required> <span><a href="kvkk.html" target="_blank">Aydınlatma metnini</a> okudum. İlan bilgileri (iletişim bilgileri hariç) kontrol edildikten sonra sitede yayınlanabilir.</span></label>
+        <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="btn big" type="submit">İlanı gönder</button>
+        <p class="status" role="status"></p>
+      </form>
+    </section>
+
+    <section class="section wrap" id="sss">
+      <h2>Sık sorulanlar</h2>
+      <details><summary>Ücretli mi?</summary><p>Hayır. İlan vermek de başvurmak da ücretsiz.</p></details>
+      <details><summary>İlanım ne zaman yayınlanır?</summary><p>Gönderdiğin ilan kontrol edildikten sonra, genellikle 24 saat içinde yayına alınır.</p></details>
+      <details><summary>Telefon numaram sitede görünür mü?</summary><p>Hayır. İşverenlerin ve adayların iletişim bilgileri sitede yayınlanmaz; yalnızca eşleştirme için kullanılır.</p></details>
+      <details><summary>Sadece Fethiye mi?</summary><p>Şimdilik Fethiye ve çevresi (Ölüdeniz, Göcek, Çalış, Hisarönü, Kayaköy, Faralya). Yakında yeni bölgeler.</p></details>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span class="logo small-logo">Sezonda</span>
+      <span>Fethiye sezonluk iş ilanları · <a href="kvkk.html">Aydınlatma metni</a></span>
+    </div>
+  </footer>
+
+  <script src="sezonda.js"></script>
+</body>
+</html>
