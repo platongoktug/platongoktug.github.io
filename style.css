@@ -135,6 +135,7 @@ h3 { font-size: 18px; margin: 0 0 4px; }
 .card p { margin: 0 0 4px; }
 .certs { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
 .certs li { display: flex; gap: 12px; }
+.certs .verify { font: 12px var(--mono); margin-left: 6px; white-space: nowrap; }
 .certs .mono { min-width: 98px; font-size: 13px; padding-top: 2px; }
 
 /* REPOS */

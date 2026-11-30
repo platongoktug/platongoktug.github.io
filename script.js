@@ -23,7 +23,7 @@ const EN = {
   e3_desc: "Supported applications and case files in legal affairs and consumer arbitration board processes at a public institution.",
   edu_h: "Education", edu_v: "Fethiye Faculty of Business · Business Administration (BA)",
   edu_when: "Expected graduation: 2027",
-  cert_h: "Certificates", c1: "IT Support Fundamentals", c2: "IT Fundamentals", c3: "IT Fundamentals", c4: "Contract Law",
+  cert_h: "Certificates", c4: "Contract Management Law", verify: "Verify ↗",
   proj_intro: "My public GitHub repositories, pulled in automatically.",
   proj_all: "See all repositories on GitHub →",
   contact_lead: "Reach out about opportunities and collaborations in finance, operations, digitalization or office/administrative roles.",
