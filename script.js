@@ -24,6 +24,11 @@ const EN = {
   edu_h: "Education", edu_v: "Fethiye Faculty of Business · Business Administration (BA)",
   edu_when: "Expected graduation: 2027",
   cert_h: "Certificates", c4: "Contract Management Law", verify: "Verify ↗",
+  f_kicker: "Featured project",
+  f_desc: "Type a ticker and get a sourced, rule-based report for a BIST or US stock from 7 public data sources. A one-click desktop app, a command-line tool and an AI-agent skill. It explains the data and deliberately gives no investment advice.",
+  f_t1: "7 data sources", f_t2: "TMS 29 quarterly maths", f_t3: "47 automated tests", f_t4: "TR / EN report",
+  f_cta: "View on GitHub →", f_origin: "Where it started: n8n + local AI + Notion →",
+  f_alt: "Stock Snapshot report: fundamentals score box and charts for THYAO",
   proj_intro: "My public GitHub repositories, pulled in automatically.",
   proj_all: "See all repositories on GitHub →",
   contact_lead: "Reach out about opportunities and collaborations in finance, operations, digitalization or office/administrative roles.",
@@ -49,6 +54,10 @@ let lang = store.get("lang") || "tr";
 function applyLang() {
   const dict = lang === "en" ? EN : TR;
   nodes.forEach(n => { const v = dict[n.dataset.i18n]; if (v) n.textContent = v; });
+  document.querySelectorAll("[data-i18n-alt]").forEach(n => {
+    n.dataset.trAlt = n.dataset.trAlt || n.alt;
+    n.alt = lang === "en" ? (EN[n.dataset.i18nAlt] || n.alt) : n.dataset.trAlt;
+  });
   document.documentElement.lang = lang;
   document.getElementById("langBtn").textContent = lang === "en" ? "TR" : "EN";
   renderStats(); renderRepos(); restartTyping();
